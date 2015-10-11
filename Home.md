@@ -9,5 +9,4 @@ Papa Pojo is a command line tool intended for use by java developers. It auto ge
 * Field Enum  
 
 #### What happens if I want to customize the code output with my own methods, then I'm stuck right? ####
-Not really. You can use Papa Pojo to create base classes and extend them with your own functionality.
-
+Not really. You can use Papa Pojo to create base classes and extend them with your own functionality. Also by overriding the base class methods you can completely customize the generated code to do whatever you need it to do.
