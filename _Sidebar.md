@@ -1,3 +1,4 @@
 **Introduction**
 * [[Home]]
 * [[Intro]]
+* [[Error]]
