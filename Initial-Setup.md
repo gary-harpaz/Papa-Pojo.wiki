@@ -1,1 +1,1 @@
-[v1.0 Binaries](../releases/tag/v1.0/papa-pojo-v1.0-bin.zip)
+[v1.0 Binaries](../releases/download/tag/v1.0/papa-pojo-v1.0-bin.zip)
