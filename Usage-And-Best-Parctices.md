@@ -1,1 +1,4 @@
-co
+When using a version control system it is recommended to commit your template files but not the generated artifact code files. This is better because your VCS will be less bloated with unnecessary derivative work. This is most easily accomplished if all the artifacts are created in a separate folder. This way you can simply set the VCS to ignore all _'.java'_ files in the folder.  
+If this is too problematic committing the artifacts files might be a better options since you will have to set an ignore rule for every new artifact file. The downside is that when Papa Pojo recreates all the templates your commit dialog may show "phantom" changes in artifact files. This could be a bit distracting.  
+With regards to the day to day usage, it is best to create a scripts folder somewhere on disk and place a batch or shell script which executes Papa Pojo from the command line. Make sure this folder is part of your system path variable so you can easily launch it when a template file has changed.
+
