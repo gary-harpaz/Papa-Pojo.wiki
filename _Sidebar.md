@@ -6,3 +6,4 @@
 **Getting Started**
 * [[Key Concepts]]
 * [[Initial Setup]]
+* [[Using The CLI]]
