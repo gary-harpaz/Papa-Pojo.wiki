@@ -1,6 +1,7 @@
 **Introduction**
 * [[Home]]
 * [[Example]]
-* [[Motivation]]
-**Introduction**
+* [[Motivation]]  
+
+**Getting Started**
 * [[Key Concepts]]
