@@ -1,0 +1,1 @@
+[v1.0 Binaries](../../releases/tag/v1.0)
