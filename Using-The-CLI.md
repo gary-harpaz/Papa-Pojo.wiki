@@ -1,5 +1,5 @@
 This section will cover the most common use case of the CLI.  
-Consider the following typical java project structure:
+Consider the following java project structure:
 ````
 src
  |
@@ -11,12 +11,13 @@ src
    DefaultOptions.pppj
    data
     |
-    Entity1.pppj
-    Entity2.pppj
+    Customer.pppj
+    Orders.pppj
     .
     .
     .    
 ````
+
    
 
 
