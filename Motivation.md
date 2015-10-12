@@ -17,6 +17,6 @@ When faced with this scenario developers split into two groups. The first group 
 #### Fluent API ####
 Fluent API's started making an appearance a few years back and have gained popularity ever since. It is claimed that they improve code readability. If you want to construct your Pojo objects using a fluent API you have to code a fluent builder class manually.  
 The process is pretty repetitive and every Pojo field will correspond to a builder class method. This also adds yet another maintenance overhead on every schema change.  
-#### So What's the point ####  
+#### So What's the point ####
 The point dear patient reader is that a Pojo class is a completely unsuitable candidate for schema definition purposes. It is currently used this way by default because there really isn't a better option. I believe that it's high time programming languages should support this internally and provide some sort of mechanism to define a type safe hard coded schema which is also reusable for multiple purposes. Alas until such times ...
-### Enter Papa Pojo ###  
+### Enter Papa Pojo! ###
