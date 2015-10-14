@@ -1,6 +1,6 @@
 To demonstrate the power of Papa Pojo the following template file is provided:  
 _sample.pppj_  
-```
+```json
 {
   "fields": {
     "firstName": "String",
@@ -38,7 +38,7 @@ _sample.pppj_
 ```  
 This is sufficient to produce the five following source files:  
 _Person.java_
-````
+````java
 package com.company.sample;
 
 
@@ -68,7 +68,7 @@ public class Person implements IPerson {
 }
 ````  
 _IPerson.java_
-````
+````java
 package com.company.sample;
 
 
@@ -82,7 +82,7 @@ public interface IPerson {
 }
 ````  
 _PersonRO.java_
-````
+````java
 package com.company.sample;
 
 import com.company.sample.Person;
@@ -104,7 +104,7 @@ public class PersonRO {
 }
 ````
 _PersonBuilder.java_
-````
+````java
 package com.company.sample;
 
 import com.company.sample.Person;
@@ -148,7 +148,7 @@ public class PersonBuilder {
 }
 ````  
 _PersonFields.java_  
-````
+````java
 package com.company.sample;
 
 
