@@ -8,3 +8,6 @@
 * [[Initial Setup]]
 * [[Using The CLI]]
 * [[Usage And Best Parctices]]
+
+**Artifact Types**
+* [[Pojo]]
