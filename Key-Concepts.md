@@ -1,5 +1,5 @@
 Papa Pojo processes template files in JSON format to produce its code output. By default it searches for files with .pppj extension but this can be configured. The most basic template type is a _Schema Source Template_. The data entity fields are declared directly in the template file. For example a Person schema may be declared as:
-````
+````json
 {
   "fields": {
     "firstName": "String",
@@ -9,7 +9,7 @@ Papa Pojo processes template files in JSON format to produce its code output. By
 }
 ````  
 In order to produce any code a template needs to define one or more __Schema Artifacts__. At a minimum the artifact should have a name and a type. The following example adds a Pojo artifact type named Person to the template:
-````
+````json
 {
   "fields": {
     "firstName": "String",
@@ -27,7 +27,7 @@ In order to produce any code a template needs to define one or more __Schema Art
 This will produce a file Person.java with a Pojo class called Person. For interface and enum artifact types the name will determine the names of the interface and enum respectively.  
 The artifacts will be created in the same folder as the template file. There are two methods to control the artifact output folder. The first is using the path property. The second is using a template link.  
 Papa Pojo supports many options for customizing the output artifacts. For example the previous template will produce getter and setter methods capitalized according to the camelCase naming convention (getAge, setAge etc.). This is the default value. To change the convention to PascalCase (GetAge, SetAge etc.) the option can be specified such:
-````
+````json
     {
       "type" : "Pojo",
       "name" : "Person",
@@ -36,7 +36,7 @@ Papa Pojo supports many options for customizing the output artifacts. For exampl
 ````
 When specified in this manner the option will only effect the Person class.  
 Consider the following template:
-````
+````json
 {
   "fields": {
     "firstName": "String",
@@ -62,7 +62,7 @@ Consider the following template:
 This example shows how to specify the _getterPrefx_ option at the template level. This will effect all artifacts defined in the template. Person1 will have Age and SetAge, Person2 will have age and setAge.   
 Even more powerful is the ability to define a _Default Options Template_. This template contains only options and nothing else. For instance assume the following template is defined:  
 _MyJavaProject/src/main/java/DefaultOptions.pppj_
-````
+````json
 {
     "options" : {
         "getterPrefix" : "",
