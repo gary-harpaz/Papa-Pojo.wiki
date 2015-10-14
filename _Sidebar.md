@@ -9,5 +9,8 @@
 * [[Using The CLI]]
 * [[Usage And Best Parctices]]
 
+**Customizing Generated Code**
+* [[Artifact Options]]
+
 **Artifact Types**
 * [[Pojo]]
