@@ -1,5 +1,5 @@
 #### Capitalization Types ####
-Papa Pojo supports several options which determine the capitalization style of various artifact members. These can be assigned with the following possible capitalization types values:
+There are several options that determine the capitalization style for artifact members. They can be assigned with the following possible capitalization types values:
 
 * camelCase - Lowercase first letter uppercase letter at the start of each word
 * PascalCase - Uppercase letter at the start of each word
