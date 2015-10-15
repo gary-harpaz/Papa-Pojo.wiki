@@ -12,3 +12,9 @@ The options are:
 * enumCapitalization - Affects only [[Field Enum]] artifactd. Sets the enum member capitalization. Default value is "camelCase".
 
 #### Member Prefixes ####
+Other conventions involve fixed prefix for getters setters and private fields. These are set using the options:
+* getterPrefix - Default value is "get".
+* setterPrefix - Default value is "set".
+* privateFieldPrefix - Default value is "_".
+
+The options are apply to several artifact types. See the table in [[Option Reference]].
