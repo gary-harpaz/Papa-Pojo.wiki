@@ -1,5 +1,5 @@
 #### Capitalization Types ####
-There are several options that determine the capitalization style for artifact members. They can be assigned with the following possible capitalization types values:
+There are several options that determine the capitalization style for artifact members. They can be assigned these possible values:
 
 * camelCase - Lowercase first letter uppercase letter at the start of each word
 * PascalCase - Uppercase letter at the start of each word
