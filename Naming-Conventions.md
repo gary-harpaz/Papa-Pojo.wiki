@@ -10,3 +10,5 @@ The capitalization options are:
 * propertyCapitalization - Affects getter an setter formatting in artifact types : [[Pojo]], [[Interface]], [[Immutable Class]] and [[Fluent Builder]]. Default value is "camelCase".  
 * publicFieldCapitalization - Affects only [[Pojo]] artifcats. When the option encapsulateFields is set to false the Pojo will contain only public fields without getters and setters capitalized according to this option. Default value is "camelCase".
 * enumCapitalization - Affects only [[Field Enum]] artifact types. Determines the enum member capitalization. Default value is "camelCase".
+
+#### Member Prefixes ####
