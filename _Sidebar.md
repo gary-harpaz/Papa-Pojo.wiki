@@ -11,6 +11,7 @@
 
 **Artifact Options**
 * [[Value Hierarchy]]
+* [[Option Reference]]
 * [[Imports Option]]
 
 **Artifact Types**
