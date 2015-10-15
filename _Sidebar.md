@@ -15,6 +15,7 @@
 * [[Imports Option]]
 * [[Naming Conventions]]  
 * [[Indent String]]
+* [[Default Options]]
 
 **Artifact Types**
 * [[Pojo]]
