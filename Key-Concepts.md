@@ -1,4 +1,4 @@
-Papa Pojo processes template files in JSON format to produce its code output. By default it searches for files with .pppj extension but this can be configured. The most basic template type is a _Schema Source Template_. The data entity fields are declared directly in the template file. For example a Person schema may be declared as:
+Papa Pojo processes JSON formated template files to produce java code files. By default it searches for files with _.pppj_ extension but this can be configured. The most basic template type is a _Schema Source Template_. It declares the data object fields directly in the template file. This template example defines a Person schema as:
 ````json
 {
   "fields": {
