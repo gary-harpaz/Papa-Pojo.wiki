@@ -13,6 +13,7 @@
 * [[Value Hierarchy]]
 * [[Option Reference]]
 * [[Imports Option]]
+* [[Naming Conventions]]
 
 **Artifact Types**
 * [[Pojo]]
