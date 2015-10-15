@@ -27,3 +27,4 @@
 **More Customization**
 * [[Advanced CLI Usage]]
 * [[Sub Schema Templates]]
+* [[Custom Artifact Paths]]
