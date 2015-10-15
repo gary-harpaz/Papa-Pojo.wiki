@@ -10,7 +10,7 @@ someGuy.setAge(70); // This should not be allowed! Can the compiler prevent this
  This in turn changes the cached value. Even worse, what if multiple threads access the same object instance and change it? The result is completely unpredictable.  
 You could solve the problem by cloning the object before returning it to the client code. This however severely reduces throughput. Ninety nine percent of the time the query is read only so cloning is mostly redundant.  
 Another solution is to create a read only interface and have the Pojo class implement it. The client code will then be exposed only to the read only interface. It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.  
-The downside of this solution is that you have to re code the interface with every change of the schema. This seems entirely unnecessary because the schema is already defined by the Pojo class.  
+The downside to is that you have to re code the interface on __every__ schema change. This seems entirely unnecessary because the schema is already defined by the Pojo class.  
 Another way to go is to use an immutable class wrapper around the Pojo object. This is almost completely write proof but again this suffers from the same re coding problem on schema change.
 #### The copy problem ####
 A common feature for data objects is the ability to produce a copy of any data object instance. You might think about implementing the `Cloneable` interface, but a quick google search about the topic will undoubtedly persuade you that this is a bad idea. It seems that Josh Bloch, a leading java software architect, recommends against implementing this interface.  
