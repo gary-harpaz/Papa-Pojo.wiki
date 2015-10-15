@@ -2,7 +2,12 @@
 Do you like coding in Java? Me too!! With Java you can produce __very reliable__ code. This is because java is a compiled type safe language. The compiler protects developers from making common coding mistakes early on in the development life cycle. Unit tests and excellent tooling help achieve easy refactorings and protect you from the dangers of introducing new changes.  
 To benefit from all this and really get the most out of Java you should follow coding best practices and design patterns. For instance it is recommended to implement your "data objects" using Pojo classes. This is especially common when using an ORM. The Pojo class then quickly becomes the one "source of truth" regrading the database schema.
 #### Caching problem ####
-A Pojo class however is useless when trying to apply it to other scenarios. What if you want to cache your data objects? The Pojo class should not be exposed to the caches client code because a developer might be tempted to alter the Pojo object which in turn changes the cached value. This is worse if multiple threads access the same object instance and change it. The result is completely unpredictable.  
+A Pojo class however is useless when trying to apply it to other scenarios. What if you want to cache your data objects? The Pojo class should not be exposed to the caches client code because a developer might be tempted to alter the Pojo object like so:
+````java
+Person someGuy=PersonCache.GetByid(1653);
+someGuy.setAge(70); // This should not be allowed! Can the compiler prevent this?
+````
+ which in turn changes the cached value. This is worse if multiple threads access the same object instance and change it. The result is completely unpredictable.  
 You could solve the problem by cloning the object before returning it to the client code. This however severely reduces throughput. Ninety nine percent of the time the query is read only so cloning is mostly redundant.  
 Another solution is to create a read only interface and have the Pojo class implement it. The client code will then be exposed only to the read only interface. It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.  
 The downside of this solution is that you have to re code the interface with every change of the schema. This seems entirely unnecessary because the schema is already defined by the Pojo class.  
