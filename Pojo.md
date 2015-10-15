@@ -1,1 +1,61 @@
-as
+A Pojo is a "Plain Old Java Object". It is used to represent simple data objects. Most ORM's (Object relational Mapper) frameworks such as hibernate, map database query results to Pojo objects.  
+Using templates Pojo artifacts can be created either with or without getters and setters. The following example demonstrates these variants:
+````json
+{
+  "fields": {
+    "firstName": "String",
+    "lastName": "String",
+    "age": "int"
+  },
+  "artifacts": [
+    {
+      "type" : "Pojo",
+      "name" : "Person1",
+      "encapsulateFields" : true
+
+    },
+    {
+      "type" : "Pojo",
+      "name" : "Person2",
+      "encapsulateFields" : false
+    }
+  ]
+}
+````  
+This yields two Pojo artifacts.  
+_Person1.java_
+````java
+package com.company.sample;
+
+
+
+public class Person1 {
+
+    private String _firstName;
+    private String _lastName;
+    private int _age;
+
+    public String getFirstName() { return _firstName; }
+    public void setFirstName(String firstName) { this._firstName = firstName; }
+    public String getLastName() { return _lastName; }
+    public void setLastName(String lastName) { this._lastName = lastName; }
+    public int getAge() { return _age; }
+    public void setAge(int age) { this._age = age; }
+
+}
+````
+_Person2.java_
+````java
+package com.company.sample;
+
+
+
+public class Person2 {
+
+    public String firstName;
+    public String lastName;
+    public int age;
+
+}
+````
+You can fine tune the capitalization for public members and prefixes as well. See [[Naming Conventions]] for details.
