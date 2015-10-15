@@ -17,4 +17,4 @@ Other conventions involve fixed prefix for getters setters and private fields. T
 * setterPrefix - Default value is "set".
 * privateFieldPrefix - Default value is "_".
 
-The options are apply to several artifact types. See the table in [[Option Reference]].
+The options apply to several artifact types. See the table in [[Option Reference]].
