@@ -58,4 +58,5 @@ public class Person2 {
 
 }
 ````
-You can fine tune the capitalization for public members and prefixes as well. See [[Naming Conventions]] for details.
+You can fine tune the capitalization of public members and prefixes as well. See [[Naming Conventions]] for details.
+####Copy Styles####
