@@ -1,4 +1,4 @@
-The following tables summarizes all available options available in Papa Pojo:
+The following tables summarizes all available options in Papa Pojo:
   
 Option| Value Type | Applicable Artifacts | Documentation
 --- | --- | --- | ---
