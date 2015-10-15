@@ -4,7 +4,7 @@ To benefit from all this and really get the most out of Java you should follow c
 #### Caching problem ####
 A Pojo class however is useless when trying to apply it to other scenarios. What if you want to cache your data objects? The Pojo class should not be exposed to the caches client code because a developer might be tempted to alter the Pojo object like so:
 ````java
-Person someGuy = PersonCache.GetByid(1653);
+Person someGuy = PersonCache.getByid(1653);
 someGuy.setAge(70); // This should not be allowed! Can the compiler prevent this?
 ````
  This in turn changes the cached value. Even worse, what if multiple threads access the same object instance and change it? The result is completely unpredictable.  
