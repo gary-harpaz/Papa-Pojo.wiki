@@ -4,7 +4,7 @@ There are several options that determine the capitalization style for artifact m
 * camelCase - Lowercase first letter uppercase letter at the start of each word
 * PascalCase - Uppercase letter at the start of each word
 * ALL_CAPS - All uppercase letters. Words are separated by an underscore
-* None - No special capitalization is applied
+* None - No special capitalization applied
 
 The capitalization options are:
 * propertyCapitalization - Affects getter an setter formatting in artifact types : [[Pojo]], [[Interface]], [[Immutable Class]] and [[Fluent Builder]]. Default value is "camelCase".  
