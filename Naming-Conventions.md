@@ -3,7 +3,7 @@ There are several options that determine the capitalization style for artifact m
 
 * camelCase - Lowercase first letter uppercase letter at the start of each word
 * PascalCase - Uppercase letter at the start of each word
-* ALL_CAPS - All uppercase letters. Separates words with underscore
+* ALL_CAPS - All uppercase letters. Words are separated by an underscore
 * None - No special capitalization is applied
 
 The capitalization options are:
