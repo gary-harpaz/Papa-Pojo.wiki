@@ -1,6 +1,6 @@
 The following table summarizes all available options in Papa Pojo:
   
-Option| Value Type | Applicable Artifacts | Special Documentation
+Option| Value Type | Apply To Artifacts | Special Documentation
 --- | --- | --- | ---
 imports | string array | all | [[Imports Option]]  
 indentString | string | all | [[Indent String]]
