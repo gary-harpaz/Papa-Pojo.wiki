@@ -26,3 +26,4 @@
 
 **More Customization**
 * [[Advanced CLI Usage]]
+* [[Sub Schema Templates]]
