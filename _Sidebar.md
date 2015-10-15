@@ -10,7 +10,7 @@
 * [[Usage And Best Parctices]]
 
 **Artifact Options**
-* [[Artifact Options]]
+* [[Value Hierarchy]]
 * [[Imports Option]]
 
 **Artifact Types**
