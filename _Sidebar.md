@@ -13,7 +13,8 @@
 * [[Value Hierarchy]]
 * [[Option Reference]]
 * [[Imports Option]]
-* [[Naming Conventions]]
+* [[Naming Conventions]]  
+* [[Indent String]]
 
 **Artifact Types**
 * [[Pojo]]
