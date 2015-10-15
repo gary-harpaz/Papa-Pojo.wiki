@@ -7,4 +7,6 @@ propertyCapitalization | capitalization types | [[Pojo]]<br>[[Interface]]<br>[[I
 publicFieldCapitalization | capitalization types | [[Pojo]]  
 encapsulateFields | boolean | [[Pojo]]  
 getterPrefix | string | [[Pojo]]<br>[[Interface]]<br>[[Immutable Class]]  
-setterPrefix | string | [[Pojo]]<br>[[Interface]]<br>[[Immutable Class]]
+setterPrefix | string | [[Pojo]]<br>[[Interface]]<br>[[Immutable Class]]  
+privateFieldPrefix | string | [[Pojo]]<br>[[Immutable Class]]<br>[[Fluent Builder]]  
+pojoCopyStyles | array of string or object members | [[Pojo]] | [[Pojo]]
