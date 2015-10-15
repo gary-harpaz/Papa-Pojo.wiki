@@ -14,3 +14,7 @@
 
 **Artifact Types**
 * [[Pojo]]
+* [[Interface]]
+* [[Immutable Class]]
+* [[Fluent Builder]]
+* [[Field Enum]]
