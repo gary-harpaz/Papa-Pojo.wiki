@@ -1,1 +1,1 @@
-a
+This option sets the string used to indent code in _.java_ files. It applies to all artifacts. Default value is four spaces.
