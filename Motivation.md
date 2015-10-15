@@ -7,7 +7,7 @@ A Pojo class however is useless when trying to apply it to other scenarios. What
 Person someGuy = PersonCache.GetByid(1653);
 someGuy.setAge(70); // This should not be allowed! Can the compiler prevent this?
 ````
- which in turn changes the cached value. This is worse if multiple threads access the same object instance and change it. The result is completely unpredictable.  
+ This in turn changes the cached value. Even worse, what if multiple threads access the same object instance and change it? The result is completely unpredictable.  
 You could solve the problem by cloning the object before returning it to the client code. This however severely reduces throughput. Ninety nine percent of the time the query is read only so cloning is mostly redundant.  
 Another solution is to create a read only interface and have the Pojo class implement it. The client code will then be exposed only to the read only interface. It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.  
 The downside of this solution is that you have to re code the interface with every change of the schema. This seems entirely unnecessary because the schema is already defined by the Pojo class.  
