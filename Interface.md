@@ -78,3 +78,10 @@ public interface IPersonRO {
 
 }
 ````
+####Properties####
+Name | Type | Description
+--- | --- | ---
+extend | String | Used if the resulting interface should extend from another interface . The value is the base interface name.
+
+####[[Options|Option Reference]]####
+_indentString, propertyCapitalization, getterPrefix, imports, setterPrefix_
