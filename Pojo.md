@@ -60,7 +60,7 @@ public class Person2 {
 ````
 You can fine tune capitalization of public members and prefixes as well. See [[Naming Conventions]] for details.
 ####Copy Styles####
-Pojo artifacts can automatically generate class members to copy object data to another object instance. This is done using the "pojoCopyStyles" option. The following example:
+Pojo artifacts can automatically generate class members that copy object data to another object instance. This is done using the "pojoCopyStyles" option. For Example:
 ````json
 {
   "fields": {
@@ -107,4 +107,18 @@ public class Person {
 
 }
 ````
-This uses the _"copyConstructor"_ style.
+This uses the _"copyConstructor"_ style. There are six copy styles altogether:  
+
+Style | Default Method Name | Is Factory
+--- | --- | ---
+copyConstructor | | true
+memberFactory | copy | true
+staticFactory | copy | true
+staticMethod | copy | false
+memberCopyTo | copyTo | false
+memberCopyFrom | copyFrom | false
+
+You can define more than one copy members such as:
+````json
+
+````
