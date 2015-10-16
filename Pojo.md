@@ -245,3 +245,4 @@ extend | String | Used if the resulting Pojo class should extend from another cl
 implement | String Array | Used if the resulting Pojo class should implement one or more interfaces. The values are the interface names to implement.
 
 ####[[Options|Option Reference]]####
+indentString, propertyCapitalization, publicFieldCapitalization, encapsulateFields, getterPrefix, imports, privateFieldPrefix, setterPrefix, pojoCopyStyles
