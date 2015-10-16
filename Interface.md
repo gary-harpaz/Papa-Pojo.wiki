@@ -81,6 +81,7 @@ public interface IPersonRO {
 ####Properties####
 Name | Type | Description
 --- | --- | ---
+isReadOnly | Boolean | When false the interface will have both getter and setter methods, otherwise only getters. Default value is false.
 extend | String | Used if the resulting interface should extend from another interface . The value is the base interface name.
 
 ####[[Options|Option Reference]]####
