@@ -238,3 +238,10 @@ public class Person {
 
 }
 ````
+####Properties####
+Name | Type | Description
+--- | --- | ---
+extend | String | Used if the resulting Pojo class should extend from another class. The value is the base class name.
+implement | String Array | Used if the resulting Pojo class should implement one or more interfaces. The values are the interface names to implement.
+
+####[[Options|Option Reference]]####
