@@ -98,7 +98,12 @@ public class PersonRO {
 }
 ````
 If the Pojo artifact declared in _"dataArtifact"_ has no [[Copy Styles|Pojo#copy-styles]] a _"copyConstructor"_ style will be automatically added to it.
+####Properties####
+Name | Type | Description
+--- | --- | ---
+dataArtifact | String | Determines the Pojo artifact name which provides the underlying data for the immutable class. This is a required property. 
+extend | String | Used if the resulting immutable class should extend from another class. The value is the base class name.
+implement | String Array | Used if the resulting immutable class should implement one or more interfaces. The values are the interface names to implement.
 
-
- 
-
+####[[Options|Option Reference]]####
+_indentString, propertyCapitalization, getterPrefix, imports, privateFieldPrefix, privateFieldName, immutableCopyDataMember, immutableDefensiveCopy_
