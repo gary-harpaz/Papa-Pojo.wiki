@@ -97,8 +97,8 @@ public class PersonRO {
 
 }
 ````
+If the Pojo artifact declared in _"dataArtifact"_ has no [[Copy Styles|Pojo#copy-styles]] a _"copyConstructor"_ style will be automatically added to it.
 
 
  
-
 
