@@ -120,5 +120,121 @@ memberCopyFrom | copyFrom | false
 
 You can define more than one copy members such as:
 ````json
+{
+  "fields": {
+    "firstName": "String",
+    "lastName": "String",
+    "age": "int"
+  },
+  "artifacts": [
+    {
+      "type" : "Pojo",
+      "name" : "Person",
+      "pojoCopyStyles" : [ "memberFactory", "copyConstructor", "staticMethod" ]
+    }
+  ]
+}
+````
+Which result in this artifact code:
+````java
+package com.company.sample;
 
+
+
+public class Person {
+
+    private String _firstName;
+    private String _lastName;
+    private int _age;
+
+    public String getFirstName() { return _firstName; }
+    public void setFirstName(String firstName) { this._firstName = firstName; }
+    public String getLastName() { return _lastName; }
+    public void setLastName(String lastName) { this._lastName = lastName; }
+    public int getAge() { return _age; }
+    public void setAge(int age) { this._age = age; }
+
+    public Person() {
+    }
+
+    public Person(Person source) {
+        copy(source,this);
+    }
+
+    public Person copy() {
+        Person target = new Person();
+        copy(this,target);
+        return target;
+    }
+
+    public static Person copy(Person source,Person target) {
+        target._firstName = source.getFirstName();
+        target._lastName = source.getLastName();
+        target._age = source.getAge();
+        return target;
+    }
+
+}
+````
+The _"memberFactory"_ and _"staticMethod"_ both have the default method name "copy". If you would like to change the former to "clone" and the latter To "copyFields" it can be declared as:
+````json
+{
+  "fields": {
+    "firstName": "String",
+    "lastName": "String",
+    "age": "int"
+  },
+  "artifacts": [
+    {
+      "type" : "Pojo",
+      "name" : "Person",
+      "pojoCopyStyles" : [
+        { "style" : "memberFactory" , "methodName" : "clone" },
+        "copyConstructor",
+        { "style" : "staticMethod" , "methodName" : "copyFields" }
+      ]
+    }
+  ]
+}
+```` 
+The resulting artifacts:
+````java
+package com.company.sample;
+
+
+
+public class Person {
+
+    private String _firstName;
+    private String _lastName;
+    private int _age;
+
+    public String getFirstName() { return _firstName; }
+    public void setFirstName(String firstName) { this._firstName = firstName; }
+    public String getLastName() { return _lastName; }
+    public void setLastName(String lastName) { this._lastName = lastName; }
+    public int getAge() { return _age; }
+    public void setAge(int age) { this._age = age; }
+
+    public Person() {
+    }
+
+    public Person(Person source) {
+        copyFields(source,this);
+    }
+
+    public Person clone() {
+        Person target = new Person();
+        copyFields(this,target);
+        return target;
+    }
+
+    public static Person copyFields(Person source,Person target) {
+        target._firstName = source.getFirstName();
+        target._lastName = source.getLastName();
+        target._age = source.getAge();
+        return target;
+    }
+
+}
 ````
