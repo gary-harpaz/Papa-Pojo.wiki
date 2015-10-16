@@ -19,7 +19,30 @@ Consider this example:
       "dataArtifact" : "Person"
     }
   ]
+}
 ````
+The immutable class artifact must be linked to a Pojo artifact. This is expressed in the _"dataArtifact"_ property. The resulting immutable class:
+````java
+package com.company.sample;
 
+import com.company.sample.Person;
+
+
+public class PersonRO {
+
+    public PersonRO(Person data) {
+        this._data = data;
+    }
+
+    private final Person _data;
+
+    public String getFirstName() { return _data.getFirstName(); }
+    public String getLastName() { return _data.getLastName(); }
+    public int getAge() { return _data.getAge(); }
+
+
+}
+````
+It is also possible to link to a Pojo artifact in another file if the immutable class is declared in a linked template. In this case Papa Pojo will also try to match _"dataArtifact"_ to artifacts defined by the _"linkTo"_ template.
 
 
