@@ -1,4 +1,4 @@
-Interface artifacts declare getter and setter abstract methods according to their schema. If an interface is read only it will have only getter methods. You can have get a Pojo artifact to implement an interface artifact using  its _implement_ property.
+Interface artifacts declare getter and setter abstract methods according to their schema. If an interface is read only it will have only getter methods. You can get a Pojo artifact to implement an interface artifact using  its _implement_ property.
 This is demonstrated by the following example template:
 ````json
 {
