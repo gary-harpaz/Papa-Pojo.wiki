@@ -58,5 +58,53 @@ public class Person2 {
 
 }
 ````
-You can fine tune the capitalization of public members and prefixes as well. See [[Naming Conventions]] for details.
+You can fine tune capitalization of public members and prefixes as well. See [[Naming Conventions]] for details.
 ####Copy Styles####
+Pojo artifacts can automatically generate class members to copy object data to another object instance. This is done using the "pojoCopyStyles" option. The following example:
+````json
+{
+  "fields": {
+    "firstName": "String",
+    "lastName": "String",
+    "age": "int"
+  },
+  "artifacts": [
+    {
+      "type" : "Pojo",
+      "name" : "Person",
+      "pojoCopyStyles" : [ "copyConstructor" ]
+    }
+  ]
+}
+````
+Yields this artifact code:
+````java
+ckage com.company.sample;
+
+
+
+public class Person {
+
+    private String _firstName;
+    private String _lastName;
+    private int _age;
+
+    public String getFirstName() { return _firstName; }
+    public void setFirstName(String firstName) { this._firstName = firstName; }
+    public String getLastName() { return _lastName; }
+    public void setLastName(String lastName) { this._lastName = lastName; }
+    public int getAge() { return _age; }
+    public void setAge(int age) { this._age = age; }
+
+    public Person() {
+    }
+
+    public Person(Person source) {
+        this._firstName = source.getFirstName();
+        this._lastName = source.getLastName();
+        this._age = source.getAge();
+    }
+
+}
+````
+This uses the _"copyConstructor"_ style.
