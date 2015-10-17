@@ -1,1 +1,66 @@
-a
+Fluent API's make code more readable and less verbose. In Papa Pojo a fluent builder artifact is class wrapper around a single Pojo artifact instance. For every field defined by the template the builder class will have a fluent setter method. For example:
+````json
+{
+  "fields": {
+    "firstName": "String",
+    "lastName": "String",
+    "age": "int"
+  },
+  "artifacts": [
+    {
+      "type" : "Pojo",
+      "name" : "Person"
+    },
+    {
+      "type" : "FluentBuilder",
+      "name" : "PersonBuilder",
+      "dataArtifact" : "Person"
+    }
+  ]
+}
+````
+The fluent builder class artifact must be linked to a Pojo artifact. This is expressed in the _"dataArtifact"_ property. The resulting builder class:
+````java
+package com.company.sample;
+
+import com.company.sample.Person;
+
+
+public class PersonBuilder {
+
+    public PersonBuilder() {
+        reset();
+    }
+
+    private Person _data;
+
+
+    public static PersonBuilder newBuilder() {
+        return new PersonBuilder();
+    }
+
+    public Person reset() {
+        Person result = _data;
+        _data = new Person();
+        return result;
+    }
+
+    public Person getData() {
+        return _data;
+    }
+    public PersonBuilder setFirstName(String firstName) {
+        _data.setFirstName(firstName);
+        return this;
+    }
+    public PersonBuilder setLastName(String lastName) {
+        _data.setLastName(lastName);
+        return this;
+    }
+    public PersonBuilder setAge(int age) {
+        _data.setAge(age);
+        return this;
+    }
+
+}
+````
+It is also possible to link to a Pojo artifact in another file if the immutable class is declared in a linked template. In this case Papa Pojo will also try to match _"dataArtifact"_ to artifacts defined by the _"linkTo"_ template.
