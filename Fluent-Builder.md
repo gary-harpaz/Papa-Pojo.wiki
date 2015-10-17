@@ -1,4 +1,4 @@
-Fluent API's make code more readable and less verbose. In Papa Pojo a fluent builder artifact is class wrapper around a single Pojo artifact instance. For every field defined by the template the builder class will have a fluent setter method. For example:
+Fluent API's make code more readable and less verbose. In Papa Pojo a fluent builder artifact is a class wrapper around a single Pojo artifact instance. For every field defined by the template the builder class will have a fluent setter method. For example:
 ````json
 {
   "fields": {
