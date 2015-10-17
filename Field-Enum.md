@@ -34,3 +34,43 @@ public enum PersonFields {
 
 }
 ````
+####Enum Options####
+Many developers, such as myself, are not fond of handling nulls. This is a big topic well documented in coding articles. When parsing some string representation of our Pojo artifact checking the field name validity can be done by converting the name to its corresponding enum member.  
+When the string does not match a valid field name instead of using a null enum value consider using an undefined enum member. Such a member can be added to the artifact by setting the _"undefinedMember"_ option.  
+To set the member capitalization style, use the _"enumCapitalization"_ option. The following example demonstrates the effects of these options:
+````json
+{
+  "fields": {
+    "firstName": "String",
+    "lastName": "String",
+    "age": "int"
+  },
+  "artifacts": [
+    {
+      "type" : "Pojo",
+      "name" : "Person"
+    },
+    {
+      "type" : "FieldEnum",
+      "name" : "PersonFields",
+      "undefinedMember" : "None",
+      "enumCapitalization" : "ALL_CAPS"
+    }
+  ]
+}
+````
+Yield the enum artifact:
+````java
+package com.company.sample;
+
+
+
+public enum PersonFields {
+
+    NONE,
+    FIRST_NAME,
+    LAST_NAME,
+    AGE
+
+}
+````
