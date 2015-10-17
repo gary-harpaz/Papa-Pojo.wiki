@@ -13,7 +13,7 @@ The _-search_ option is a directive interpreted by papa pojo which tells it how 
 ````
 -search r|nr folder[/pattern]
 ````
-It has two parameters. The second folder parameter specifies in which folder to look for template files. The first parameter sets if the search should include sub folders as well (recursive r) or limited to the folder itself only (non recursive nr). Finally an optional pattern can be suffixed to the folder determining which template files will be matched by the search.  
+It has two parameters. The second folder parameter specifies in which folder to look for template files. The first parameter declares if the search should include sub folders as well (recursive r) or limited to the folder itself only (non recursive nr). Finally an optional pattern can be suffixed to the folder determining which template files will be matched by the search.  
 The simple use case above is equivalent to the following more explicit command:
 ````
 papa-pojo -sources path-to-src-folder -search r path-to-src-folder/*.pppj
