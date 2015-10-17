@@ -18,7 +18,7 @@ The simple use case above is equivalent to the following more explicit command:
 ````
 papa-pojo -sources path-to-src-folder -search r path-to-src-folder/*.pppj
 ````
-By default when no other options are passed besides the _-source_ option the path parameter will be recursively searched for template files with _.pppj_ extension.
+By default when no other options are passed besides the _-source_ option the path parameter will be recursively searched for template files with _.pppj_ extension.  
 Both the sources and the search options can be specified more than once. For instance if your sources are contained in two sibling folders and both of them can have templates use the execute the following command:
 ````
 papa-pojo -sources folder-src1 -search r folder-src1 -sources folder-src2 -search r folder-src2
