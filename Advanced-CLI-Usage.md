@@ -4,7 +4,7 @@ To output a short reference of available options enter:
 papa-pojo -help
 ````  
 ####Search Option####
-In [[Using The CLI]] the simplest use case was explained, which involves a single _-sources_ option along with a folder parameter paramter:
+In [[Using The CLI]] the simplest use case was explained, which involves a single _-sources_ option along with a folder parameter:
 ````
 papa-pojo -sources path-to-src-folder
 ````
@@ -28,3 +28,8 @@ If you would rather pass to the command line the exact templates files to match 
 ````
 papa-pojo -sources path-to-src-folder -template tmp-path1 -template tmp-path2
 ````
+####List Option####
+If you are not sure which template files should be matched and you want to test it before actually parsing the templates use the _-list_ option. The _-search_ and _-template_ options will work as before. In the shell window the templates that matched will be outputted but not actually parsed. 
+####Clean Option####
+If you want to delete all the artifact files that Papa Pojo had generated  use the _-clean_ option. This can be useful if for instance you accidentally committed a large number of auto generated code files to source control. Instead of deleting them one by one this provides an easy way to delete all artifacts at once.  
+When combined with the _-list_ option the artifacts will not actually be deleted but only outputted to the shell window.
