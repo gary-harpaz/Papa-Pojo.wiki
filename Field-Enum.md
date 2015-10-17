@@ -74,3 +74,5 @@ public enum PersonFields {
 
 }
 ````
+####[[Options|Option Reference]]####
+_indentString, enumCapitalization, undefinedMember, imports_
