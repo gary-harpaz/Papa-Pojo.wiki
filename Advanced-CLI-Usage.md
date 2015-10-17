@@ -1,1 +1,2 @@
-a
+To use the Papa Pojo command line interface enter the papa-pojo batch or shell scripts with appropriate options. They can be found in the bin folder included in the [binary distribution](../releases).  
+//In [[Using The CLI]] it 
