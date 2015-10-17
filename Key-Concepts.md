@@ -76,4 +76,4 @@ _MyJavaProject/src/main/java/com/company/Person.pppj_ and
 _MyJavaProject/src/main/java/com/company/Order.pppj_  
 Both templates will be effected by the default values. Naturally options defined at the template level override the default template values and options defined at the artifact level override the options defined at the template level.  
 Thus it is possible to define default options according your teams specific code conventions once and mostly forget about it. If necessary it is always possible to override options at more specific levels.  
-See the default options file used by Papa Pojo and tweak it to fit your conventions.
+See the [[default options|Default Options]] file used by Papa Pojo and tweak it to fit your conventions.
