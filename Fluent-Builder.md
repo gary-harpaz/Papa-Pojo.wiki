@@ -66,7 +66,7 @@ public class PersonBuilder {
 It is also possible to link to a Pojo artifact in another file if the immutable class is declared in a linked template. In this case Papa Pojo will also try to match _"dataArtifact"_ to artifacts defined by the _"linkTo"_ template.
 ####Using The Builder####
 To create a new builder it is recommended to use the static _"newBuilder"_ method and follow up with setting the field values. You can change the name of the method using the _"fluentNewBuilderName"_ option.  
-After initializing the fields you can invoke the _"getData"_ or _"reset"_ methods to get the new Pojo instance. The former will just return the data instance while the latter will also create a new instance. This lets you reuse the builder to create more data instances. To change these metho names set the _"fluentGetDataName"_ and _"fluentResetBuilderName"_ options respectively.
+After initializing the fields you can invoke the _"getData"_ or _"reset"_ methods to get the new Pojo instance. The former will just return the data instance while the latter will also create a new instance. This lets you reuse the builder to create more data instances. To change these method names set the _"fluentGetDataName"_ and _"fluentResetBuilderName"_ options respectively.
 This demonstrates the effect of these options:
 ````json
 {
