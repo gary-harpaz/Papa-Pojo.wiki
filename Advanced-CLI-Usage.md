@@ -3,7 +3,7 @@ To output a short reference of available options enter:
 ````
 papa-pojo -help
 ````  
-####The Search Option####
+####Search Option####
 In [[Using The CLI]] the simplest use case was explained, which involves a single _-sources_ option along with a folder parameter paramter:
 ````
 papa-pojo -sources path-to-src-folder
@@ -22,4 +22,9 @@ By default when no other options are passed besides the _-source_ option the pat
 Both the sources and the search options can be specified more than once. For instance if your sources are contained in two sibling folders and both of them can have templates use the execute the following command:
 ````
 papa-pojo -sources folder-src1 -search r folder-src1 -sources folder-src2 -search r folder-src2
+````
+####Template Option####
+If you would rather pass to the command line the exact templates files to match as parameters it can be done using the _-template_ option. For instance if you have two template files only with paths: tmp-path1 and tmp-path2 you can execute the command as:
+````
+papa-pojo -sources path-to-src-folder -template tmp-path1 -template tmp-path2
 ````
