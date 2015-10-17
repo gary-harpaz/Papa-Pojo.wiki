@@ -135,4 +135,12 @@ public class PersonBuilder {
 
 }
 ````
+####Properties####
+Name | Type | Description
+--- | --- | ---
+dataArtifact | String | Determines the Pojo artifact name which provides the underlying data for the builder class. This is a required property. 
+extend | String | Used if the resulting builder class should extend from another class. The value is the base class name.
+implement | String Array | Used if the resulting builder class should implement one or more interfaces. The values are the interface names to implement.
 
+####[[Options|Option Reference]]####
+_indentString, propertyCapitalization, setterPrefix, imports, privateFieldPrefix, privateFieldName, fluentNewBuilderName, fluentGetDataName, fluentResetBuilderName_
