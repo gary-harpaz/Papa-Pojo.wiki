@@ -1,6 +1,6 @@
 By default an artifact file is created in the same folder as the template in which it is defined. In this section two methods are reviewed that can affect the resulting path to artifact file.
 ####The Path Parameter###
-To change the output path you can set artifact _path_ property. Its value is the relative path between the template folder and artifact output folder. Template example _Person.pppj_:
+To change the output path you can set the artifact _path_ property. Its value is the relative path between the template folder and artifact output folder. Template example _Person.pppj_:
 ````json
 {
   "fields": {
@@ -39,4 +39,4 @@ Assuming the previous template file resides in a folder named "people", a link t
 }
 ````
 In this example _Person3_ artifact path will be "more-people/Person3.java".  
-The _linkTo_ parameter value is the relative path between the link template folder to the source template file. Another interesting feature provided by link templates is the ability to declare artifacts that are part of the schema in different files. 
+The _linkTo_ parameter value is the relative path between the link template folder to the source template file. Another interesting feature provided by link templates is the ability to declare artifacts that belong to the same schema in different files. 
