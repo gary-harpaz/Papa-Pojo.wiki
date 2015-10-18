@@ -46,3 +46,5 @@ A _sub schema template_ can link to this template and declare only the small sub
   ]
 }
 ````
+This expresses an important relationship between the details and the master that is only implied when using standard coding methods. Firstly the field types are identical in both views. With standard coding the types would have been declared twice and could change independently. If for instance the "id" type were to change from String to int only the _schema source template_ needs to change. All sub template artifacts will be affected automatically.  
+Secondly the sub template provides protection against schema changes in the schema source. A field name declared in the sub template must also be declared in the schema source and Papa Pojo validates that this it the case. Otherwise the sub template can not be parsed.
