@@ -29,7 +29,7 @@ Using a _sub schema template_ might help you to implement master details correct
 }
 ````
 A _sub schema template_ can link to this template and declare only the small sub set of field names required by the masters view. For instance in _PersonHeader.pppj_:
-''''json
+````json
 {
   "subTemplateFields" : [
     "id",
@@ -45,4 +45,4 @@ A _sub schema template_ can link to this template and declare only the small sub
     }
   ]
 }
-''''
+````
