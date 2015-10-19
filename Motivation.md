@@ -26,7 +26,33 @@ This is almost completely write proof. Still this suffers from the same downside
 #### The copy problem ####
 A common requirement for data objects is to be able to copy or clone the data to a new instance. Usually a shallow copy will suffice, other times custom logic is used to create deep copies. You might think about implementing the `Cloneable` interface, but a quick google search about this will undoubtedly dissuade you. It seems there is a consensus that this is bad practice including Josh Bloch, author of some the core Java libraries, who recommends against implementing this interface.  
 An alternative suggested by the community is to use external libraries which expose serialization API's to perform the copy. But what about performance? Under the hood serialization undoubtedly uses reflection. How can you be sure this won't cause a performance bottle neck in the future? What if you don't want or can't add a dependency to an external library? There can be many reasons for not wanting to add a dependency to your project (for the record Papa Pojo does not add a dependency to your project, you can stop using it whenever you want).  
-Really the only option left is to implement a copy constructor in your Pojo class or some other copy method which copies the source object fields to the target object fields line by line, field by field. What about schema changes? You guessed it, another error prone maintenance headache.  
+Really the only option left is to implement a copy constructor in your Pojo class or some other copy method. For example:
+````java
+public class Person {
+
+    private String _firstName;
+    private String _lastName;
+    private int _age;
+
+    public String getFirstName() { return _firstName; }
+    public void setFirstName(String firstName) { this._firstName = firstName; }
+    public String getLastName() { return _lastName; }
+    public void setLastName(String lastName) { this._lastName = lastName; }
+    public int getAge() { return _age; }
+    public void setAge(int age) { this._age = age; }
+
+    public Person(Person source) {
+        this._firstName = source.getFirstName();
+        this._lastName = source.getLastName();
+        this._age = source.getAge();
+        //Difficult maintenance needs to change every time the Pojo class is updated
+    }
+
+    public Person() {
+    }
+}
+````
+Such copying methods are all similar. They will assign the source object fields to the target object fields line by line, field by field. __What about schema changes__? You guessed it, another error prone maintenance headache.  
 #### Interfacing with generic API's ####
 Often during development it is necessary to interact with other API's that are not type safe. These typically take the form of some key value store. It could be an HTTP query string, or a redis cache\ store etc. Often you need to read or write the data fields using Strings that are identical to the Pojo object field names. The Pojo class however provides no help in converting it's hard coded field names to Strings.  
 When faced with this scenario developers split into two groups. The first group will hard code the field name as a literal String whenever the value needs to be read or written. The more industrious group will create an enum whose members are identical to the Pojo field names. Both solutions are poor maintenance choices and add to the coding overhead whenever a schema change occurs.  
