@@ -45,7 +45,7 @@ public class PersonRO {
 ````
 It is also possible to link to a Pojo artifact in another file if the immutable class is declared in a [[linked template|Custom Artifact Paths#schema-link-templates]]. In this case Papa Pojo will also try to match _"dataArtifact"_ to artifacts defined by the _"linkTo"_ template.
 ####Copying The Data###
-It is a common requirement for immutable classes to be able to copy their underlying data on demand. It can then be modified and encapsulated again to a new immutable class instance. This is common when updating cached data because it creates a "transaction like" behavior for in memory data.  
+It is a common requirement for immutable classes to be able to copy their underlying data on demand. It can then be modified and encapsulated again to a new immutable class instance. This is common when updating cached data because it behaves similarly to updating a database record.  
 To expose a copy member you must set the _"immutableCopyDataMember"_ option. It determines the method name used to copy the data.  
 Another issue with immutable classes is called "defensive copying". The code responsible to create the immutable class can also keep a reference to the data passed in the class constructor. It can potentially be used to change the underlying data.  
 If you want to protect against such a scenario set the _"immutableDefensiveCopy"_ option to true. This will cause the class constructor to create a copy of the source parameter before setting the immutable data field. The cost is a potentially redundant copy operation every time an immutable object is created.
