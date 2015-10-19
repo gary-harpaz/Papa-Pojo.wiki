@@ -110,7 +110,7 @@ Both solutions are poor maintenance choices and add to the coding overhead __whe
 More often then not the change will be applied only to the Pojo class leaving the enum or String literals outdated. This can result in bugs which will be detectable only at run time sometimes when already in production.
 #### Fluent API ####
 Fluent API's started making an appearance a few years back and have gained popularity ever since. It is claimed that they improve code readability. If you want to construct your Pojo objects using a fluent API you have to code a fluent builder class manually.  
-The process is pretty repetitive and every Pojo field will correspond to a builder class method. This also adds yet another maintenance overhead on every schema change.  
+The process is pretty repetitive and every Pojo field will correspond to a builder class method. This also adds yet another maintenance overhead on __every schema change__.  
 #### So What's the point? ####
 The point dear patient reader is that a Pojo class is a completely unsuitable candidate for schema definition purposes. It is currently used this way by default because there really isn't a better option. I believe that it's high time programming languages should support this internally and provide some sort of mechanism to define a type safe hard coded schema which is also reusable for multiple purposes. Alas until such times ...
 ### Enter Papa Pojo! ###
