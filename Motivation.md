@@ -77,7 +77,36 @@ public class PersonController extends HttpServlet {
   }
 }
 ````
-The more industrious group will create an enum whose members are identical to the Pojo field names. Both solutions are poor maintenance choices and add to the coding overhead whenever a schema change occurs.  
+The more industrious group will create an enum whose members are identical to the Pojo field names.
+````java
+public enum PersonFields {
+    id,
+    firstName,
+    lastName,
+    age
+}
+````
+````java
+public class PersonController extends HttpServlet {
+
+  public void init() throws ServletException {
+  }
+
+  public void doGet(HttpServletRequest request,
+                    HttpServletResponse response)
+            throws ServletException, IOException {
+      response.setContentType("text/html");
+      int personID=Integer.parseInt(request.getParameter(PersonFields.id.toString()));      
+      ImmutablePerson someGuy = PersonCache.getByid(personID);
+      PrintWriter out = response.getWriter();
+      out.println("<h1>Name = "+someGuy .firstName+" "+someGuy.lastName+"</h1>");
+  }
+  
+  public void destroy() {
+  }
+}
+````
+Both solutions are poor maintenance choices and add to the coding overhead whenever a schema change occurs.  
 More often then not the change will be applied only to the Pojo class leaving the enum or String literals outdated. This can result in bugs which will be detectable only at run time sometimes when already in production.
 #### Fluent API ####
 Fluent API's started making an appearance a few years back and have gained popularity ever since. It is claimed that they improve code readability. If you want to construct your Pojo objects using a fluent API you have to code a fluent builder class manually.  
