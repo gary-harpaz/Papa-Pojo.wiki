@@ -1,4 +1,4 @@
-By default an artifact file is created in the same folder as the template in which it is defined. In this section two methods are reviewed that can affect the resulting path to artifact file.
+By default an artifact file is created in the same folder as the template in which it is defined. In this section two methods are reviewed that can affect the resulting path to the artifact file.
 ####The Path Parameter###
 To change the output path you can set the artifact _path_ property. Its value is the relative path between the template folder and artifact output folder. Template example _Person.pppj_:
 ````json
