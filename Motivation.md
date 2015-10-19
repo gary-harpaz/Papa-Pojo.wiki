@@ -106,7 +106,7 @@ public class PersonController extends HttpServlet {
   }
 }
 ````
-Both solutions are poor maintenance choices and add to the coding overhead whenever a schema change occurs.  
+Both solutions are poor maintenance choices and add to the coding overhead __whenever a schema change occurs__.  
 More often then not the change will be applied only to the Pojo class leaving the enum or String literals outdated. This can result in bugs which will be detectable only at run time sometimes when already in production.
 #### Fluent API ####
 Fluent API's started making an appearance a few years back and have gained popularity ever since. It is claimed that they improve code readability. If you want to construct your Pojo objects using a fluent API you have to code a fluent builder class manually.  
