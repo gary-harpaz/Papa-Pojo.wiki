@@ -27,7 +27,7 @@ To produce any code a template needs to define one or more __Schema Artifacts__.
 ````
 This will produce a file _Person.java_ with a [[Pojo]] class called Person. Interface and enum names are also set using the artifact "name" property.  
 By default artifacts are created in the same folder as the template file. There are two methods to change the output folder. The first is using the "path" artifact property. The second is using a _schema link template_. For further details see [[Custom Artifact Paths]]. 
-Papa Pojo supports many options for customizing the output artifacts. For example the previous template will produce getter and setter methods capitalized according to the camelCase naming convention (getAge, setAge etc.). This is the default value. To change the convention to PascalCase (GetAge, SetAge etc.) the option can be specified such:
+Papa Pojo supports many options that customize code output. For instance the previous template will produce getter and setter methods capitalized according to the camelCase naming convention (getAge, setAge etc.). This is the default value. To change the convention to PascalCase (GetAge, SetAge etc.) the option can be specified such:
 ````json
     {
       "type" : "Pojo",
