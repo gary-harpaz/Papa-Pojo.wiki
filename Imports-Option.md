@@ -1,4 +1,4 @@
-This option applies to all artifact types. It determines which import statements will be output at the top of the artifact _.java_ file. This is useful if your field types include classes that need to be imported. The value is specified using a JSON array of strings.  
+This option applies to all artifact types. It determines which import statements will be output at the top of the artifact _.java_ file. This is useful if your field types include classes that need to be imported. The value is specified using a JSON array with string members.  
 For example in the following template:
 ````json
 {
