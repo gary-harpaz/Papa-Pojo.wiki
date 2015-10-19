@@ -60,7 +60,7 @@ Consider the following template:
   ]
 }
 ````
-This example shows how to specify the _getterPrefx_ option at the template level. This will effect all artifacts defined in the template. Person1 will have Age and SetAge, Person2 will have age and setAge.   
+This example shows how to specify the _getterPrefx_ option at the template level. It will affect all artifacts defined in the template. Person1 will have Age and SetAge, Person2 will have age and setAge.   
 Even more powerful is the ability to define a _Default Options Template_. This template contains only options and nothing else. For instance assume the following template is defined:  
 _MyJavaProject/src/main/java/DefaultOptions.pppj_
 ````json
