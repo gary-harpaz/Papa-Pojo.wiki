@@ -15,7 +15,7 @@ IPersonRO someGuy = PersonCache.getByid(1653);
 someGuy.setAge(70); // This will not compile!!
 ((Person)someGuy).setAge(70); // This however will compile
 ````
-It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.
+It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.  
 If you are familiar with using an ORM you know that at some point the schema will change and you will need to apply the change to the Pojo class. Of course you also need to re code your interface on __every schema change__ to match the new Pojo class. But why? The schema change was already applied to the Pojo class. Seems preety unnecessary.  
 Another way to go is to use an immutable class wrapper around the Pojo object. This is almost completely write proof but again this suffers from the same re coding problem on schema change.
 #### The copy problem ####
