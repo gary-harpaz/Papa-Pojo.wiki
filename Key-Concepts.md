@@ -1,4 +1,5 @@
-Papa Pojo produces Java code files from JSON formated template files. By default it searches for files with _.pppj_ extension but this can be configured. The most basic template type is a _Schema Source Template_. It declares the data object fields directly in the template file. This template example defines a Person schema as:
+Papa Pojo produces Java code files from JSON formated template files. By default it searches for files with _.pppj_ extension but this can be configured. The most basic template type is a _Schema Source Template_. It declares the data object fields directly in the template file.  
+This template example defines a Person schema as:
 ````json
 {
   "fields": {
@@ -8,7 +9,7 @@ Papa Pojo produces Java code files from JSON formated template files. By default
   }
 }
 ````  
-In order to produce any code a template needs to define one or more __Schema Artifacts__. At a minimum the artifact should have a name and a type. The following example adds a Pojo artifact type named Person to the template:
+To produce any code a template needs to define one or more __Schema Artifacts__. At a minimum the artifact should have a name and a type. The following example adds a Pojo artifact type named Person to the template:
 ````json
 {
   "fields": {
