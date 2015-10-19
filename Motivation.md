@@ -1,4 +1,4 @@
-#### The Pojo Class ####
+#### Pojo Classes ####
 Do you like coding in Java? Me too!! With Java you can produce __very reliable__ code. This is because java is a compiled type safe language. The compiler protects developers from making common coding mistakes early on in the development life cycle. Unit tests and excellent tooling help achieve easy refactorings and protect you from the dangers of introducing new changes.  
 To benefit from all this and really get the most out of Java you should follow coding best practices and design patterns. For instance it is recommended to implement your "data objects" using Pojo classes. This is especially common when using an ORM. The Pojo class then quickly becomes the one "source of truth" regrading the database schema.
 #### Caching Problem ####
@@ -23,7 +23,7 @@ ImmutablePerson someGuy = PersonCache.getByid(1653);
 someGuy.setAge(70); // Does not compile. Read only safety at compile time. Problem solved.
 ````
 This is almost completely write proof. Still this suffers from the same downside as the read only interface. The immutable class wrapper must be updated on __every schema change__.
-#### The copy problem ####
+#### Pojo Copying ####
 A common requirement for data objects is to be able to copy or clone the data to a new instance. Usually a shallow copy will suffice, other times custom logic is used to create deep copies. You might think about implementing the `Cloneable` interface, but a quick google search about this will undoubtedly dissuade you. It seems there is a consensus that this is bad practice including Josh Bloch, author of some the core Java libraries, who recommends against implementing this interface.  
 An alternative suggested by the community is to use external libraries which expose serialization API's to perform the copy. But what about performance? Under the hood serialization undoubtedly uses reflection. How can you be sure this won't cause a performance bottle neck in the future? What if you don't want or can't add a dependency to an external library? There can be many reasons for not wanting to add a dependency to your project (for the record Papa Pojo does not add a dependency to your project, you can stop using it whenever you want).  
 Really the only option left is to implement a copy constructor in your Pojo class or some other copy method. For example:
