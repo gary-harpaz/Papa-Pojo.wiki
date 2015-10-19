@@ -4,7 +4,7 @@ Papa Pojo templates have three levels of option values:
 * Artifact Level - Affect only the specific artifact the option is applied to. Overrides options at the template level and default options template levels.  
 
 The following example demonstrates applying options:
-````json
+````
 {
   "fields": {
     "firstName": "String",
