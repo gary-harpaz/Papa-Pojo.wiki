@@ -55,7 +55,29 @@ public class Person {
 Such copying methods are all similar. They will assign the source object fields to the target object fields line by line, field by field. __What about schema changes__? You guessed it, another error prone maintenance headache.  
 #### Interfacing with generic API's ####
 Often during development it is necessary to interact with other API's that are not type safe. These typically take the form of some key value store. It could be an HTTP query string, or a redis cache\ store etc. Often you need to read or write the data fields using Strings that are identical to the Pojo object field names. The Pojo class however provides no help in converting it's hard coded field names to Strings.  
-When faced with this scenario developers split into two groups. The first group will hard code the field name as a literal String whenever the value needs to be read or written. The more industrious group will create an enum whose members are identical to the Pojo field names. Both solutions are poor maintenance choices and add to the coding overhead whenever a schema change occurs.  
+When faced with this scenario developers split into two groups. The first group will hard code the field name as a literal String whenever the value needs to be accessed.
+````java
+public class PersonController extends HttpServlet {
+
+  public void init() throws ServletException {
+  }
+
+  public void doGet(HttpServletRequest request,
+                    HttpServletResponse response)
+            throws ServletException, IOException {
+      response.setContentType("text/html");
+      //hard coded string literal, welcome to 2001
+      int personID=Integer.parseInt(request.getParameter("id"));      
+      ImmutablePerson someGuy = PersonCache.getByid(personID);
+      PrintWriter out = response.getWriter();
+      out.println("<h1>Name = "+someGuy .firstName+" "+someGuy.lastName+"</h1>");
+  }
+  
+  public void destroy() {
+  }
+}
+````
+The more industrious group will create an enum whose members are identical to the Pojo field names. Both solutions are poor maintenance choices and add to the coding overhead whenever a schema change occurs.  
 More often then not the change will be applied only to the Pojo class leaving the enum or String literals outdated. This can result in bugs which will be detectable only at run time sometimes when already in production.
 #### Fluent API ####
 Fluent API's started making an appearance a few years back and have gained popularity ever since. It is claimed that they improve code readability. If you want to construct your Pojo objects using a fluent API you have to code a fluent builder class manually.  
