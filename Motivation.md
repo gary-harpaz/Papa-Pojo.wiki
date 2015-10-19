@@ -17,7 +17,12 @@ someGuy.setAge(70); // This will not compile!!
 ````
 It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.  
 If you are familiar with using an ORM you know that at some point the schema will change and you will need to apply the change to the Pojo class. Of course you also need to re code your interface on __every schema change__ to match the new Pojo class. But why? The schema change was already applied to the Pojo class. Seems preety unnecessary.  
-Another way to go is to use an immutable class wrapper around the Pojo object. This is almost completely write proof but again this suffers from the same re coding problem on schema change.
+Another way to go is to use an immutable class wrapper around the Pojo object.
+````java
+ImmutablePerson someGuy = PersonCache.getByid(1653);
+someGuy.setAge(70); // Does not compile. Read only safety at compile time. Problem solved.
+````
+This is almost completely write proof. Still this suffers from the same downside as the read only interface. The immutable class wrapper must be updated on __every schema change__.
 #### The copy problem ####
 A common requirement for data objects is to be able to copy or clone the data to a new instance. Usually a shallow copy will suffice, other times custom logic is used to create deep copies. You might think about implementing the `Cloneable` interface, but a quick google search about the topic will undoubtedly persuade you that this is a bad idea. It seems that Josh Bloch, a leading java software architect, recommends against implementing this interface.  
 An alternative suggested by the community is to use external libraries which expose serialization API's to perform the copy. But what about performance? Under the hood serialization undoubtedly uses reflection. How can you be sure this won't cause a performance bottle neck in the future? What if you don't want or can't add a dependency to an external library? There can be many reasons for not wanting to add a dependency to your project (for the record Papa Pojo does not add a dependency to your project, you can stop using it whenever you want).  
