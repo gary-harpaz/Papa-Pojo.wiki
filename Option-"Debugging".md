@@ -16,4 +16,4 @@ For example:
   ]
 }
 ````
-When Papa Pojo executes any artifact marked with "debugOptions" : true will output to the shell window all values that affected it and their origins.
+When Papa Pojo executes any artifact marked with "debugOptions" : true it will output to the shell window all values that affected it and their origins.
