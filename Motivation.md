@@ -66,7 +66,7 @@ public class PersonController extends HttpServlet {
                     HttpServletResponse response)
             throws ServletException, IOException {
       response.setContentType("text/html");
-      //hard coded string literal, welcome to 2001
+      //hard coded string literal, welcome back to 2001
       int personID=Integer.parseInt(request.getParameter("id"));      
       ImmutablePerson someGuy = PersonCache.getByid(personID);
       PrintWriter out = response.getWriter();
