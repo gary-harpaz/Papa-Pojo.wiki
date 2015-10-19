@@ -15,8 +15,8 @@ IPersonRO someGuy = PersonCache.getByid(1653);
 someGuy.setAge(70); // This will not compile!!
 ((Person)someGuy).setAge(70); // This however will compile
 ````
-It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.  
-The downside to is that you have to re code the interface on __every schema change__. But why? The schema change was already applied to the Pojo class. Seems preety unnecessary.  
+It's not full proof because the client code can still cast the instance to the Pojo class but it's better then nothing.
+If you are familiar with using an ORM you know that at some point the schema will change and you will need to apply the change to the Pojo class. Of course you also need to re code your interface on __every schema change__ to match the new Pojo class. But why? The schema change was already applied to the Pojo class. Seems preety unnecessary.  
 Another way to go is to use an immutable class wrapper around the Pojo object. This is almost completely write proof but again this suffers from the same re coding problem on schema change.
 #### The copy problem ####
 A common requirement for data objects is to be able to copy or clone the data to a new instance. Usually a shallow copy will suffice, other times custom logic is used to create deep copies. You might think about implementing the `Cloneable` interface, but a quick google search about the topic will undoubtedly persuade you that this is a bad idea. It seems that Josh Bloch, a leading java software architect, recommends against implementing this interface.  
