@@ -28,4 +28,4 @@ Another useful command is '-clean'. It works the same way except that instead of
 ````
 papa-pojo -sources path-to-src-folder -clean
 ````
-For further details about the CLI see [[Advanced CLI Usage]]
+For further details about the CLI see [[Advanced CLI Usage]].
