@@ -1,5 +1,4 @@
 **Introduction**
-* [[Home]]
 * [[Example]]
 * [[Motivation]]  
 
